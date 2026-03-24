@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Secret Page</title>
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    margin-top: 150px;
+    background-color: lightyellow;
+}
+
+/* Tiny clickable dot fixed at bottom center */
+.tiny-dot {
+    display: inline-block;
+    width: 8px;           /* small circle */
+    height: 8px;
+    background-color: black;
+    border-radius: 50%;   /* makes it round */
+    cursor: pointer;      /* pointer on hover */
+    position: fixed;
+    bottom: 10px;         /* distance from bottom */
+    left: 50%;            /* horizontally center */
+    transform: translateX(-50%);
+}
+</style>
+</head>
+<body>
+
+<h1>🎉 Secret Page Unlocked! 🎉</h1>
+<p>You found the hidden “O” link!</p>
+
+<!-- Tiny clickable dot -->
+<a href="nextsecret.html" class="tiny-dot"></a>
+
+</body>
+</html>
